@@ -18,6 +18,10 @@
 
 如果 GPT 不能读取 GitHub 页面，提供固定版本的 raw 文件链接，或手动上传 `INSTALL.md`、`install/workbook.json`、`curriculum/starter.csv` 和 runtime 协议。普通用户无需运行仓库里的 Python。
 
+## 日常使用
+
+先选语言和任务，按需选词书。导师从已有练习接着教，回应你的表达，给一项具体反馈，再换情境复测。保存后可查看所选词书进度。见[完整流程及设计依据](workflows/SESSION.md)。
+
 ## What is different?
 
 - Learner-owned data: your private Sheet is the authoritative state, not model memory.
@@ -78,3 +82,7 @@ The builder emits a Google Sheets batchUpdate payload for a **new blank spreadsh
 ## References
 
 Settles & Meeder (2016), [A Trainable Spaced Repetition Model for Language Learning](https://aclanthology.org/P16-1174/); [Duolingo HLR implementation](https://github.com/duolingo/halflife-regression). The code in this repository is independently authored; it does not bundle Duolingo code or datasets. [CEFR descriptors](https://www.coe.int/en/web/common-european-framework-reference-languages) are a reference for functional goal setting, not a certification. [Paul Nation's vocabulary resources](https://www.wgtn.ac.nz/lals/resources/paul-nations-resources) are suggested for standardized external assessment; no test items are copied.
+
+### 多语言数据结构
+
+从 Google Sheet 的 `Learning_Home` 先选择语言，再查看该语言的各本词书及独立进度。英语下的 CET-4 全词库与自选练习集分开统计。统一视图按语言和稳定 ID 关联，新的语言可共用输入表。SQLite 维护可复用的词条和词书归属，个人学习记录保存在私人表格。见[数据结构、保存规则和升级验证](workflows/DATA_MODEL.md)。
