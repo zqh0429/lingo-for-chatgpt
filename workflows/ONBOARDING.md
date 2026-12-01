@@ -2,6 +2,8 @@
 
 ## Intake and starting difficulty
 
+When the learner starts practice before setup or asks to try Lingo, run FIRST_LESSON first. Start placement immediately when the learner requests it.
+
 Read verified System, Knowledge and Dashboard. Reuse the existing profile, goal and logged placement attempts. Ask once for any missing details that would change the exercises. In text, a learner can answer with one line, for example `travel, airport and hotel; IELTS 6.0, speaking 5.5; 10 min/day`. An exam score, test date, target date, daily time, and personal word list are optional. Start with the available goal and current defaults if the learner wants to begin immediately. Never assume a native language from the interface language.
 
 Accept CET-4, CET-6, IELTS (type and subscores if supplied), TOEFL (reported scale and subscores if supplied), other assessments, or a concrete self-description. Use the score as a self-reported starting clue in its own exam and scale. Use the relevant skill subscore when available. For speaking goals, validate spoken-task ability with production even when the reported overall result is strong. If an old, ambiguous, or incomplete score leaves the start unclear, use the adjacent-stage probes below. Avoid exam-to-exam score conversions and CEFR claims. A learner can also ask to start harder or easier.

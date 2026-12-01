@@ -7,6 +7,7 @@
   "workbook": "install/workbook.json",
   "curriculum": "curriculum/starter.csv",
   "workflows": {
+    "first_lesson": "workflows/FIRST_LESSON.md",
     "onboarding": "workflows/ONBOARDING.md",
     "daily": "workflows/DAILY.md",
     "commit": "workflows/COMMIT.md"
