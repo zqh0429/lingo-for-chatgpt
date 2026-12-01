@@ -1,0 +1,9 @@
+# CET-4 vocabulary progress
+
+Offer this view when a learner asks to try CET-4 vocabulary tracking. It uses 24 existing vocabulary entries selected for practice. The denominator is the sampler, and does not estimate exam-wide coverage or predict a score.
+
+After the user requests the view, reuse their verified private workbook. Resolve the native sheet IDs and check for `CET4_Progress`. Reuse an existing compatible tab. To create it, give `tools/build_cet_progress.py` an unused native sheet ID and apply its batch once. The script produces request JSON locally and never connects to Google. Read back the 24 rows and summary counts. The tab is an optional report with no changes to the installed curriculum or learning records.
+
+Show **practiced / 24**, then the counts for receptive success, independent productive success, items practiced with no success yet, and historical mastery. Count distinct words with valid events across placement and practice. Receptive and productive success can overlap. Historical mastery comes from the existing Knowledge formula with delayed evidence. A guessed or skipped item never adds success, and assisted/exposure events add coverage only. Reuse existing, applicable evidence. Scope summaries to this sampler.
+
+When the learner wants to try, offer a short batch tied to the sampler. Give priority to an item with prior unsuccessful recall and introduce a few other words. Use the onboarding protocol for unassessed items while onboarding is pending. Use the daily protocol and its word boundary for normal practice. On explicit save, append through COMMIT and then reread the report. Tell the learner what changed, e.g. “covered 5 → 8; independent use 2 → 3.”
