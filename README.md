@@ -22,6 +22,7 @@
 
 - Learner-owned data: your private Sheet is the authoritative state, not model memory.
 - First lesson: learn one useful expression, try it in context, and use it again when the situation changes. Start without a placement test.
+- CET-4 dictionary database: build a local SQLite catalog from pinned ECDICT data. See [CET-4 word database](workflows/CET_WORDBOOK.md).
 - Vocabulary progress: try the 24-word CET-4 practice sampler in the workbook and see coverage, recognition, independent use, and historical mastery. See [CET-4 progress](workflows/CET_PROGRESS.md).
 - Personalized placement: optional CET-4/6, IELTS or TOEFL results help choose a starting difficulty; travel, daily or academic goals shape the scenarios. Text placement defaults to eight questions per round, with multiple choice and open responses; daily practice defaults to four. Live voice defaults to one prompt at a time.
 - HLR-inspired scheduling: separate receptive and productive memory, recall probability, review date and priority.
