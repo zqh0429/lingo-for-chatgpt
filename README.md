@@ -11,7 +11,7 @@
 1. 创建一个私人 ChatGPT Project（建议命名 Lingo），或先使用普通文字会话。连接自己的 Google Drive，允许 Google Sheets 读写。若所在会话只支持搜索，请换到支持写入的模式；不要假称安装完成。
 2. 把 [Lingo 仓库链接](https://github.com/zqh0429/lingo-for-chatgpt) 发给 ChatGPT，并说：
 
-   > 请在我的账户中安装 Lingo v0.1。读取此仓库的 INSTALL.md、manifest.json 和安装所需文件。只创建 Lingo 自己的私人学习表格，不修改无关文件；先检查是否已安装，完成后验证读写和公式，再引导我做水平测评。
+   > 请在我的账户中安装 Lingo v0.1。读取此仓库的 INSTALL.md、manifest.json 和安装所需文件。只创建 Lingo 自己的私人学习表格，不修改无关文件；先检查是否已安装，完成后验证读写和公式，再按我想练的场景直接给我一节短课。
 
 3. 安装完成后，按 GPT 提供的指引把 `runtime/PROJECT.md` 与实际数据库链接复制到 Project 指令（目前不能保证 GPT 可自动修改 Project 设置）。
 4. 说「开始今天的学习」，可开启 ChatGPT 原生语音；结束语音后说「结束学习并保存」。
@@ -21,6 +21,7 @@
 ## What is different?
 
 - Learner-owned data: your private Sheet is the authoritative state, not model memory.
+- First lesson: learn one useful expression, try it in context, and use it again when the situation changes. Start without a placement test.
 - Personalized placement: optional CET-4/6, IELTS or TOEFL results help choose a starting difficulty; travel, daily or academic goals shape the scenarios. Text placement defaults to eight questions per round, with multiple choice and open responses; daily practice defaults to four. Live voice defaults to one prompt at a time.
 - HLR-inspired scheduling: separate receptive and productive memory, recall probability, review date and priority.
 - Evidence first: ChatGPT appends observed practice; spreadsheet formulas compute status and unlock new items.
@@ -45,6 +46,7 @@ GitHub release → ChatGPT (installer + tutor)
 | `install/workbook.json` | Exact sheet names, capacities, headers, seed and formulas |
 | `runtime/PROJECT.md` | Copyable Project runtime instructions |
 | `runtime/STATE.md` | Read/write rules, resume, failure and privacy |
+| `workflows/FIRST_LESSON.md` | Goal-based expression, guided practice and transfer |
 | `workflows/ONBOARDING.md` | Learner profile, adaptive assessment, goals |
 | `workflows/DAILY.md` | Review scheduling, boundary, voice handoff |
 | `workflows/COMMIT.md` | Evidence extraction and safe persistence |
