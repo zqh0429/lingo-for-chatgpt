@@ -25,5 +25,6 @@
     "native ChatGPT voice"
   ],
   "no_external_server": true,
-  "no_external_api_key": true
+  "no_external_api_key": true,
+  "skill": "SKILL.md"
 }
