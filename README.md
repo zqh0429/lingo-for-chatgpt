@@ -21,7 +21,7 @@
 ## What is different?
 
 - Learner-owned data: your private Sheet is the authoritative state, not model memory.
-- Personalized curriculum: placement assessment, goal and stage selection; tested and inferred knowledge are kept distinct.
+- Personalized placement: optional CET-4/6, IELTS or TOEFL results help choose a starting difficulty; travel, daily or academic goals shape the scenarios. Text placement defaults to eight questions per round, with multiple choice and open responses; daily practice defaults to four. Live voice defaults to one prompt at a time.
 - HLR-inspired scheduling: separate receptive and productive memory, recall probability, review date and priority.
 - Evidence first: ChatGPT appends observed practice; spreadsheet formulas compute status and unlock new items.
 - No developer-operated service: only GitHub distribution and existing user-owned accounts.
