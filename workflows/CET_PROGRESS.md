@@ -11,3 +11,7 @@ When the learner wants to try, offer a short batch tied to the sampler. Give pri
 ## Answering in chat
 
 When the current chat client provides tappable answer choices that return a learner response, use single-select controls for the recognition questions. Group the choices into one submission if the control supports it. Keep question numbers stable across the controls and the free-response prompts. Keep production prompts in text or voice, and never include their answers among the choices. If the chat offers only plain text, show the same numbered choices and accept a compact reply such as `1A 2B`. Count only the learner's submitted choices, and wait for an explicit save request before writing results.
+
+## Save this round
+
+After giving feedback, if there are unsaved observed results and the client can return a tappable action as a learner message, show **保存本轮** (Save this round) and **暂不保存** (Skip saving). Treat selecting Save this round or typing the equivalent as explicit consent for the current batch only. A skipped action does not write records. In a plain-text client, accept the same action as text. Keep the same session and event IDs across a retry. On repeated Save, read back matching prior records and report success without appending again. After successful readback, show the updated CET progress and retire the save action for that batch.
