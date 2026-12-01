@@ -11,7 +11,10 @@
     "onboarding": "workflows/ONBOARDING.md",
     "daily": "workflows/DAILY.md",
     "commit": "workflows/COMMIT.md",
-    "session": "workflows/SESSION.md"
+    "session": "workflows/SESSION.md",
+    "data_model": "workflows/DATA_MODEL.md",
+    "cet_sampler": "workflows/CET_PROGRESS.md",
+    "cet_wordbook": "workflows/CET_WORDBOOK.md"
   },
   "requirements": [
     "read public repository files",
