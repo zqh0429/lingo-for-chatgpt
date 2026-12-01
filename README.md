@@ -18,6 +18,8 @@
 
 如果 GPT 不能读取 GitHub 页面，提供固定版本的 raw 文件链接，或手动上传 `INSTALL.md`、`install/workbook.json`、`curriculum/starter.csv` 和 runtime 协议。普通用户无需运行仓库里的 Python。
 
+[Lingo Skill 指令](SKILL.md)定义如何识别用户需求、选择工作流和判断任务完成。
+
 ## 日常使用
 
 先选语言和任务，按需选词书。导师从已有练习接着教，回应你的表达，给一项具体反馈，再换情境复测。保存后可查看所选词书进度。见[完整流程及设计依据](workflows/SESSION.md)。
