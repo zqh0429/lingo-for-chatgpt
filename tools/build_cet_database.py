@@ -41,29 +41,20 @@ def build(source, license_path, output):
         pass
     try:
         with sqlite3.connect(output) as db:
-            db.executescript("""
-                CREATE TABLE words (
-                    word_id TEXT PRIMARY KEY NOT NULL,
-                    word TEXT NOT NULL COLLATE NOCASE UNIQUE,
-                    phonetic TEXT,
-                    meaning_zh TEXT NOT NULL,
-                    source_tags TEXT NOT NULL,
-                    bnc_rank INTEGER,
-                    coca_rank INTEGER
-                );
-                CREATE TABLE metadata (
-                    key TEXT PRIMARY KEY NOT NULL,
-                    value TEXT NOT NULL
-                );
-                CREATE INDEX words_bnc_rank ON words(bnc_rank);
-            """)
-            db.executemany("INSERT INTO words VALUES (?,?,?,?,?,?,?)", rows)
-            db.executemany("INSERT INTO metadata VALUES (?,?)", [
-                ("source", SOURCE), ("source_revision", REVISION),
-                ("source_csv_sha256", digest), ("source_license", notice),
-                ("selection", "ECDICT entries with the exact cet4 tag"),
-                ("word_count", str(len(rows))),
-            ])
+            db.execute("PRAGMA foreign_keys = ON")
+            db.executescript(Path(__file__).with_name("catalog.sql").read_text(encoding="utf-8"))
+            db.execute("INSERT INTO catalog_sources VALUES (?,?,?,?,?)",
+                       ("ecdict-pinned", SOURCE, REVISION, digest, notice))
+            db.execute("INSERT INTO wordbooks VALUES (?,?,?,?,?)",
+                       ("en", "cet4-ecdict", "CET-4 · ECDICT",
+                        "ECDICT entries with the exact cet4 tag", "ecdict-pinned"))
+            db.executemany("""
+                INSERT INTO entries
+                (language, entry_id, word, phonetic, meaning_zh, source_id, source_tags,
+                 bnc_rank, coca_rank) VALUES ('en',?,?,?,?, 'ecdict-pinned',?,?,?)
+            """, rows)
+            db.executemany("INSERT INTO wordbook_entries VALUES ('en','cet4-ecdict',?)",
+                           ((row[0],) for row in rows))
             if db.execute("PRAGMA integrity_check").fetchone()[0] != "ok":
                 raise ValueError("SQLite integrity check failed")
     except Exception:

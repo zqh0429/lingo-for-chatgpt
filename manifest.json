@@ -10,7 +10,8 @@
     "first_lesson": "workflows/FIRST_LESSON.md",
     "onboarding": "workflows/ONBOARDING.md",
     "daily": "workflows/DAILY.md",
-    "commit": "workflows/COMMIT.md"
+    "commit": "workflows/COMMIT.md",
+    "session": "workflows/SESSION.md"
   },
   "requirements": [
     "read public repository files",
