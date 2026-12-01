@@ -1,0 +1,24 @@
+{
+  "name": "Lingo",
+  "version": "0.1.0",
+  "schema_version": 1,
+  "entrypoint": "INSTALL.md",
+  "runtime": "runtime/PROJECT.md",
+  "workbook": "install/workbook.json",
+  "curriculum": "curriculum/starter.csv",
+  "workflows": {
+    "onboarding": "workflows/ONBOARDING.md",
+    "daily": "workflows/DAILY.md",
+    "commit": "workflows/COMMIT.md"
+  },
+  "requirements": [
+    "read public repository files",
+    "Google Sheets create/read/write (user-authorized)"
+  ],
+  "optional": [
+    "Google Drive folder management",
+    "native ChatGPT voice"
+  ],
+  "no_external_server": true,
+  "no_external_api_key": true
+}

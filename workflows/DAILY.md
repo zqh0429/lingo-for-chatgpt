@@ -1,0 +1,15 @@
+# Daily session
+
+## Prepare (text)
+Read System!A1:C25, Knowledge!A1:P301 (page as needed), Dashboard!A1:B13, Daily_Queue!A1:N21. Check B5 verified, B17 complete, expected ID, capacity, no formula errors. Queue is already sorted by priority; for short sessions select 3–5 distinct items prioritizing overdue, then active learning, then untested foundation. Keep modalities separate. Set a stable unique session ID, record selected IDs and exact allowed item inventory in the conversation. Active candidates may be taught only if `allowed=YES`; no new candidate outside budget. For a strict revision session use foundation/mastered only (plus explicitly selected learning items if learner requests). Never treat the mere presence of a word in the target book as permission.
+
+## Practice
+Use Four Strands as a flexible heuristic: meaningful input, meaningful output, targeted study and fluency. For 20 minutes allocate approximately 5 minutes each, adapt to the user's actual goal. For each target aim for 2–4 exposures in varied contexts and one independent retrieval per modality before hints. Exposure quota is a design default, not a validated optimal repetition count. Vary context only within approved senses, collocations and grammar. Use Chinese explanation when the English boundary is too small. Generate one short prompt at a time; before speaking/writing, self-check target-language words, senses, morphology, grammar against allowed IDs. If unknown, simplify rather than introduce silently. On violation, disclose, rephrase and don't treat accidental exposure as planned mastery. Natural dialogue must not be sacrificed to forced repetitions; report unmet targets.
+
+For receptive testing: present a target in an allowed sentence/audio then ask meaning without giving answer. For productive testing: describe meaning/task in Chinese or permitted context without showing target word. First independent attempt is scored; prompted correction is assisted evidence, not independent success. If first attempt fails and later succeeds after hints, retain incorrect; don't add a second correct record for same skill this session. Free conversation can count only when genuinely independent and appropriate. Track exposures separately.
+
+## Voice handoff
+Prepare plan in text. User manually starts ChatGPT native voice in same conversation. Keep output short and avoid lengthy metadata. If Voice tools unavailable, do not attempt live DB updates; use the prepared plan. On ending voice, return to text and ask to save; review available transcript, record only verifiable utterances. Transcript can differ from audio; never infer pronunciation or listening skill merely from the transcript. If missing/ambiguous, ask for clarification or skip that event. No guarantee of token-level control or automatic transcript availability. No automatic save on app close.
+
+## Finish
+On user request execute COMMIT. If no assessment happened, acknowledge and do not invent a row. Display actual saved state and next-session suggestions. No background scheduler; time-based formulas are evaluated when Sheet recalculates and is read. Refresh/recalculate if stale.
