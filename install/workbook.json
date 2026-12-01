@@ -261,7 +261,7 @@
         "allowed"
       ],
       "seed_cells": {
-        "A2": "=IFERROR(SORT(FILTER(Memory!A2:N601,Memory!L2:L601>0),12,FALSE),\"\")"
+        "A2": "=IF(COUNTIF(Memory!L2:L601,\">0\")=0,\"\",QUERY(Memory!A2:N601,\"select * where L > 0 order by L desc\",0))"
       },
       "formats": {
         "G2:G601": "DATE_TIME",
